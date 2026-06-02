@@ -4,6 +4,7 @@
     box-sizing: border-box;
 }
 
+
 .parent{
     padding: 40px;
     margin: 0;
@@ -13,7 +14,7 @@
 .col{
     width: 150px;
     height: auto;
-    padding:0;
+    padding:0;d
 }
 .nav-bar{
     display: flex;
@@ -25,12 +26,10 @@
 }
 .nav-icons{
 display: flex;
-    width: 10px;
-    height: 05px;
-    padding: 45px;
+align-items: center;
     gap: 20px;
     margin-left: auto;
-    padding-right: 300px;
+    padding-right: 30px;
 }
 .fa-solid{
     padding: 10px;
@@ -84,6 +83,7 @@ display: flex;
 }
 .about{
     display:flex;
+    flex-direction: row;
     padding: 80px;
     gap: 40px;
     align-items: flex-start;
@@ -92,27 +92,149 @@ display: flex;
     display: flex;
     flex-direction: column;
     gap: 20px;
-    min-width: 200px;
+    min-width: 220px;
 }
 .about-left h2{
     font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
 
 }
 .about-left a {
     text-decoration: none;
     color: black;
-    font-weight: 500px;
+    font-weight: 500;
+    font-size: 16px;
 }
 .about-cards{
     display: flex;
+    flex-direction: row;
     gap: 30px;
 }
 .card{
     padding: 40px;
     border-radius: 8px;
-    max-width: 350px;
+    width: 300px;
 }
 .card i{
     font-size: 30px;
     margin-bottom: 15px;
+}
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.card-blue {
+background-color: #1a4a6b;
+color: white;
+}
+.program-card:nth-child(1) {
+    border-top: 6px solid #2d8a4e;  /* green */
+}
+
+.program-card:nth-child(2) {
+    border-top: 6px solid #c8a020;  /* gold */
+}
+
+.program-card:nth-child(3) {
+    border-top: 6px solid #1a4a6b;  /* dark blue */
+}
+/* card end */
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 80px;
+    background: linear-gradient(to right, #1a4a6b, #2d8a6e, #c8a020);
+    text-align: center;
+}
+.stat h2{
+    font-size: 52px;
+    color: white;
+    font-weight: bold;
+}
+.stat p{
+    font-size: 16px;
+    color: white;
+    max-width: 180px;
+    text-transform: uppercase;
+
+}
+/* starting of programs part */
+.programs{
+    padding: 80px;
+    text-align: center;
+}
+.programs h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.programs-subtitle{
+    max-width: 900px;
+    color: #555;
+    margin:0 auto 60px;
+    line-height: 1.7;
+    
+}
+.programs-grid{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.program-card{
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    padding: 35px;
+    width: 320px;
+    min-width: 380px;
+    text-align: left;
+
+    display: flex;
+flex-direction: column;
+transition: 0.3s ease;
+}
+.program-card h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color:#1a4a6b;
+
+}
+.program-card p{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.program-card ul{
+    padding-left: 18px;
+    
+}
+.program-card ul li{
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #333;
+}
+.program-card ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.program-card ul li a:hover {
+    color: #e87722;  /* orange on hover */
+    transform: translateY(-8px);
+}
+.undergraduate{
+    border-top: 6px solid #2d8a4e;
+}
+.masters {
+    border-top: 6px solid #c8a020;
+}
+.tag{
+    background-color: #e87722;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
 }
